@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Épaules">
+<rect width="32" height="32" rx="3" fill="#113A43"/>
+<circle cx="16" cy="10.4" r="4.2" fill="#F0EDE4"/>
+<path d="M6 17.6V24.4M26 17.6V24.4M6 21H26" stroke="#E08A2E" stroke-width="2" fill="none"/>
+<circle cx="16" cy="21" r="2.8" fill="#E08A2E"/>
+</svg>
